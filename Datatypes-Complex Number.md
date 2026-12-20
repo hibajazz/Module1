@@ -23,15 +23,7 @@ print("Imaginary part:", x.imag)
 ```
 
 ## Output
-
-```
-Enter the real part: 4
-Enter the imaginary part: 5
-Complex number: (4+5j)
-Real part: 4.0
-Imaginary part: 5.0
-
-```
+<img width="1271" height="173" alt="image" src="https://github.com/user-attachments/assets/7723537c-6619-465e-bbda-76ac69c8a6d1" />
 
 ## Result
 The Python program to read two integers, create a complex number using the complex() function, and display the complex number along with its real and imaginary parts was successfully executed, and the output was verified.
