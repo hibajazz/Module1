@@ -15,10 +15,7 @@ print("a")
 ```
 
 ## Output
-```
-T
-a
-```
+<img width="1112" height="71" alt="image" src="https://github.com/user-attachments/assets/f61f90bd-e442-4f82-887c-f4ca3db3701e" />
 
 ## Result
 
